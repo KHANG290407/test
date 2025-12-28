@@ -1,0 +1,23 @@
+--cpu Cortex-M3
+"rada\startup_stm32f103xb.o"
+"rada\main.o"
+"rada\stm32f1xx_it.o"
+"rada\stm32f1xx_hal_msp.o"
+"rada\stm32f1xx_hal_gpio_ex.o"
+"rada\stm32f1xx_hal_tim.o"
+"rada\stm32f1xx_hal_tim_ex.o"
+"rada\stm32f1xx_hal.o"
+"rada\stm32f1xx_hal_rcc.o"
+"rada\stm32f1xx_hal_rcc_ex.o"
+"rada\stm32f1xx_hal_gpio.o"
+"rada\stm32f1xx_hal_dma.o"
+"rada\stm32f1xx_hal_cortex.o"
+"rada\stm32f1xx_hal_pwr.o"
+"rada\stm32f1xx_hal_flash.o"
+"rada\stm32f1xx_hal_flash_ex.o"
+"rada\stm32f1xx_hal_exti.o"
+"rada\system_stm32f1xx.o"
+--strict --scatter "RADA\RADA.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "RADA.map" -o RADA\RADA.axf
